@@ -4,7 +4,7 @@ Projects in C/C++.
 ## Projects
 These are different smaller projects that I've done to in C/C++.
 ### Sensor Log Analyzer
-
+A simple autonomous vehicle sensor log analyzer. Takes user input to define 5 "snapshots" that include data such as speed, distance from an obstacle, and battery level. Uses data to find the average speed of the vehicle as well as to determine whether or not the vehicle is in danger.
 - Takes data as an input and stores it within a struct.
 - Uses an array of structs to store multiple inputs. 
 - Uses functions and pointer variables to do calculations, analyze, and finally output the data.
