@@ -281,7 +281,7 @@ int main() {
     cin >> removeCheckpoint;
     cout << "\n";
 
-    cout << "Original(Forward):\n";
+    cout << "Original(Forward):\n";                                               //printing outputs for History Nodes.
     printHistoryForward(head2);
     cout << "Original(Backward):\n";
     printHistoryBackward(tail);
