@@ -1,8 +1,7 @@
 # C-and-Cpp
-Projects in C/C++.
+A collection of smaller projects in C/C++ exploring different concepts and techniques such as pointers, linked lists, object-oriented programming (OOP), and header files.
 
 ## Projects
-These are different smaller projects that I've done to in C/C++.
 ### Sensor Log Analyzer (C)
 A simple autonomous vehicle sensor log analyzer. Takes user input to define 5 "snapshots" that include data such as speed, distance from an obstacle, and battery level. Uses data to find the average speed of the vehicle as well as to determine whether or not the vehicle is in danger.
 - Takes data as an input and stores it within a struct.
