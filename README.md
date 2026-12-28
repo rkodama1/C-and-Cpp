@@ -12,4 +12,8 @@ Simulates a simple route log manager for a robot. The robot moves through differ
 - Uses singly and doubly linked lists to represent planned routes and well as the robots completed checkpoint history.
 - Structs are used to represent the two types of nodes.
 - Pointers are used to traverse linked lists.
-### SmartInvest Portfolio Risk Tracker (C++)
+### Investment Portfolio Risk Tracker (C++)
+Simplified version of an investing platform that takes user input describing investments in a portfolio and calculates the value, profit, and overall portfolio performance.
+- Uses headers to organize functions by class.
+- Classes and objects used to keep track of investments and portfolio performance.
+- Pointer to allocate memory for an array during runtime instead of compilation.
