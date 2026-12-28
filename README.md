@@ -11,4 +11,5 @@ A simple autonomous vehicle sensor log analyzer. Takes user input to define 5 "s
 Simulates a simple route log manager for a robot. The robot moves through different checkpoints to pick up or deliver items. The robot stores planned checkpoints as well as it's travel history.
 - Uses singly and doubly linked lists to represent planned routes and well as the robots completed checkpoint history.
 - Structs are used to represent the two types of nodes.
-- Pointers are used to traverse linked lists. 
+- Pointers are used to traverse linked lists.
+### SmartInvest Portfolio Risk Tracker (C++)
